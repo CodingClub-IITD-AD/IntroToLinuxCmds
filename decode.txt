@@ -1,0 +1,52 @@
+
+          _zALgO_sTaRt_:
+    // r666_iNiT_tHe_AbYsS
+  l0ad1mm   r6      0x666B0AD
+    
+// s33d1ng_th3_pL4gu3
+          l0ad1mm r1 0xABCDEF
+    l0ad1mm r2 0xDEADBEEF          l0ad1mm r3 0xBAADF00D
+
+    c4LL           _v0iD_pUnctuRe_
+
+// r34L1ty_ch3ck_f4iLuRe
+    l0ad1mm r4 0xABCDEF         bR4ncHn3q r1 r4 _mELtD0wN_
+    l0ad1mm r4 0xDEADBEEF
+    bR4ncHn3q r2 r4 _mELtD0wN_
+          l0ad1mm r4 0xBAADF00D
+    bR4ncHn3q r3 r4 _mELtD0wN_
+
+    h4LT_4nD_C4TcH_f1R3
+
+// ----------------------------
+// _v0iD_pUnctuRe_: dIGitAL_bURiAL
+// ----------------------------
+    _v0iD_pUnctuRe_:
+      st0r3 r6 r1 0
+                sub1mm r6 r6 1
+    
+    st0r3 r6 r2 0          sub1mm r6 r6 1
+
+    st0r3 r6 r3 0
+    sub1mm r6 r6 1
+
+          c4LL _b1t_r0t_
+
+    // r3gurg1t4t3_th3_v0iD
+    4dd1mm r6 r6 1             l0ad r3 r6 0
+    4dd1mm r6 r6 1
+    l0ad r2 r6 0          4dd1mm r6 r6 1
+    l0ad r1 r6 0
+
+    r3tUrn_t0_nuLL
+
+// ----------------------------
+// _b1t_r0t_: r3g1st3r_cLuSt3rf*ck
+// ----------------------------
+          _b1t_r0t_:
+    l0ad1mm r1 0x000000        l0ad1mm r2 0xFFFFFF
+    l0ad1mm r3 0x123456
+    r3tUrn
+
+          _mELtD0wN_:
+    l0ad1mm r5 0xDEAD      h4Lt_f0r3v3r
